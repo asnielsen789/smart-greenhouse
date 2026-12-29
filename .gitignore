@@ -1,0 +1,6 @@
+# Local Wi-Fi settings: copy config.example.h to config.h
+/Code/iot/firmware/src/config.h
+
+# Exam documents and local AI context
+/Other/
+/CLAUDE.md

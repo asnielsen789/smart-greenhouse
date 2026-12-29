@@ -1,0 +1,15 @@
+data/
+models/
+outputs/
+__pycache__/
+*.pyc
+.pytest_cache/
+iot/certs/ca/
+iot/certs/broker/
+iot/certs/group/
+iot/certs/devices/
+iot/images/
+iot/services/devices.db
+iot/broker/data/
+iot/firmware/.pio/
+iot/firmware/certs/
